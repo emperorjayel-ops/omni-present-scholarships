@@ -158,7 +158,7 @@
 <section class="page-view" data-page="vetting" id="page-vetting">
     <a class="back-link" href="#/home">← All pages</a>
     <h1 class="page-title">Academic Vetting</h1>
-    <p class="page-sub">Every student completes the program&#x27;s academic vetting the same way, at every age: record a video — at least 2 minutes long — saying in your own words why you deserve the scholarship, and submit the link here. Instructors watch every video.</p>
+    <p class="page-sub">Every student completes the program&#x27;s academic vetting the same way, at every age: record a video — at least 2 minutes long — covering three things: what you are interested in, why you want to do this, and why you feel you deserve the scholarship. Submit the link here. Instructors watch every video.</p>
 
     <div class="card" id="vetDone" hidden>
       <h2>Vetting submitted ✓</h2>
@@ -167,7 +167,7 @@
     </div>
     <form id="vetForm" class="card" autocomplete="off">
       <label for="vetVideo">Your video — at least 2 minutes</label>
-      <p class="field-help">Record a video of the student speaking, in their own words, about why they deserve the scholarship — at least 2 minutes long. Post it where it can be watched by link (for example YouTube) and paste the link here. Students under 18 take part with a guardian permission slip, as always.</p>
+      <p class="field-help">Record a video of the student speaking, in their own words — at least 2 minutes long — covering three things: what they are interested in, why they want to do this, and why they feel they deserve the scholarship. Post it where it can be watched by link (for example YouTube) and paste the link here. Students under 18 take part with a guardian permission slip, as always.</p>
       <input type="text" id="vetVideo" placeholder="Video link (YouTube or a shared video link)" />
       <p class="status" id="vetMsg" aria-live="polite"></p>
       <div class="btn-row"><button class="btn" type="submit">Submit vetting</button></div>
@@ -215,7 +215,8 @@
     <div class="card">
       <p>Free enrollment enrolls you for the <strong>God&#x27;s Eye test</strong> — the Excalibur test in the PMI God&#x27;s Eye program. The scholarship goes to students who pass the test and can activate the God&#x27;s Eye device, per the program.</p>
       <p class="mt">To qualify in this app:</p>
-      <ol class="steps"><li>Enroll in this track — free, no payment step.</li><li>Complete any 4 of the 5 earning activities.</li><li>Complete your academic vetting — your video, at least 2 minutes, on why you deserve the scholarship.</li><li>Students under 18 file the guardian permission slip.</li><li>An Instructor verifies your activities and reviews your vetting.</li></ol>
+      <ol class="steps"><li>Enroll in this track — free, no payment step.</li><li>Complete any 4 of the 5 earning activities.</li><li>Complete your academic vetting — your video, at least 2 minutes, on why you deserve the scholarship.</li><li>Students under 18 file the guardian permission slip.</li><li>An Instructor verifies your activities and watches your vetting video.</li></ol>
+      <p class="mt">Complete the four activities and your vetting video, and the scholarship is yours — an earned opportunity to go to school, not a lottery and not a maybe. On this track you still take the God's Eye test, and your certificate is yours once you complete the course.</p>
     </div>
     <div class="btn-row">
       <a class="btn" href="#/enroll">Enroll in this track — free</a>
@@ -227,11 +228,11 @@
     <h1 class="page-title">Multimedia TV &amp; Radio Scholarship</h1>
     <p class="page-sub">Course track · Free entry</p>
 
-    <div class="value-banner"><p class="value-big">$1,306,126</p><p class="value-note">in services in kind per scholarship, per the program&#x27;s Schedule A — TV carriage, production, radio airtime, and training</p></div>
+    <div class="value-banner"><p class="value-big">$1,306,126</p><p class="value-note">in services in kind per scholarship, per the program&#x27;s Schedule A — TV carriage, production, radio airtime, and training, used during the program and after the program</p></div>
     <div class="card">
-      <p>Free enrollment puts you <strong>in consideration</strong> for the multimedia scholarship — your own TV and radio station track on the Dominion Network. Enrolling does not by itself award the scholarship: you still have to fit the requirements to be considered, and the scholarship is merit-judged.</p><p class="mt dim">Radio and TV are running now on the CEO Network; Dominion Network partner stations launch in 2027.</p>
+      <p>Free enrollment puts you on the track for the multimedia scholarship — your own TV and radio station track on the Dominion Network. Complete any four of the five earning activities and submit your vetting video, and the scholarship is yours — an earned opportunity, not a lottery and not a maybe. On this track you still have to pass your courses, and your certificate is yours once you complete the course.</p><p class="mt dim">Radio and TV are running now on the CEO Network; Dominion Network partner stations launch in 2027.</p>
       <p class="mt">To qualify in this app:</p>
-      <ol class="steps"><li>Enroll in this track — free, no payment step.</li><li>Complete any 4 of the 5 earning activities.</li><li>Complete your academic vetting — your video, at least 2 minutes, on why you deserve the scholarship.</li><li>Students under 18 file the guardian permission slip.</li><li>An Instructor verifies your activities and reviews your vetting.</li></ol>
+      <ol class="steps"><li>Enroll in this track — free, no payment step.</li><li>Complete any 4 of the 5 earning activities.</li><li>Complete your academic vetting — your video, at least 2 minutes, on why you deserve the scholarship.</li><li>Students under 18 file the guardian permission slip.</li><li>An Instructor verifies your activities and watches your vetting video.</li></ol>
     </div>
     <div class="btn-row">
       <a class="btn" href="#/enroll">Enroll in this track — free</a>
@@ -483,7 +484,7 @@ $("vetForm").addEventListener("submit",function(ev){
   function fail(t){msg.textContent=t;msg.className="status err";}
   if(!state.student)return fail("Enroll first — your video attaches to your enrollment.");
   var link=$("vetVideo").value.trim();
-  if(!link)return fail("Paste the link to your video — at least 2 minutes, in your own words, on why you deserve the scholarship.");
+  if(!link)return fail("Paste the link to your video — at least 2 minutes, covering what you are interested in, why you want to do this, and why you feel you deserve the scholarship.");
   state.vetting={video:link,date:new Date().toLocaleDateString(),reviewed:false};
   save(); msg.textContent=""; msg.className="status"; renderAll();
 });
